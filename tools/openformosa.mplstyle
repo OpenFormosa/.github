@@ -1,0 +1,24 @@
+# OpenFormosa chart style. Use with: plt.style.use("openformosa.mplstyle")
+# Register Noto Sans TC first (see make_chart.py).
+figure.facecolor: f2eadc
+axes.facecolor: f2eadc
+savefig.facecolor: f2eadc
+font.family: Noto Sans TC
+font.size: 14
+text.color: 17120d
+axes.labelcolor: 64584c
+axes.edgecolor: 17120d
+axes.linewidth: 1.2
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.grid: False
+axes.titlelocation: left
+axes.titlesize: 20
+axes.titleweight: bold
+axes.prop_cycle: cycler('color', ['154f83', '64584c', '0b6b50', 'c64332', 'c99022'])
+xtick.color: 64584c
+ytick.color: 17120d
+ytick.left: False
+xtick.bottom: False
+legend.frameon: False
