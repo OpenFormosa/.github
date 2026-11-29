@@ -142,7 +142,7 @@
 
 ### 參與貢獻（固定文字，見範本）
 
-連到 `CONTRIBUTING.md`、Discord、openformosa.com/community/，並列出三個信箱：一般聯絡 hello@、安全問題 security@、行為準則 conduct@。
+連到網站的[貢獻指南](https://openformosa.com/contributing/)與[行為準則](https://openformosa.com/code-of-conduct/)、Discord、openformosa.com/community/，並列出三個信箱：一般聯絡 hello@、安全問題 security@、行為準則 conduct@。
 
 ### 授權（固定句型，見範本）
 

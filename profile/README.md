@@ -14,7 +14,8 @@ OpenFormosa 是大家一起打造的台灣開源 AI 社群。通用大模型不�
 | [ubi_tokenizer](https://github.com/OpenFormosa/ubi_tokenizer) | 穿山甲 | 純 Python 的 byte-level BPE 斷詞器 |
 | [barbet-harness-library](https://github.com/OpenFormosa/barbet-harness-library) | 五色鳥 | 版本化技能與小模型推論工具 |
 | [OpenTaigi](https://github.com/OpenFormosa/OpenTaigi) | | 互動式台語教學網站 |
-| [openformosa.com](https://github.com/OpenFormosa/openformosa.com) | | 官方網站原始碼 |
+| [blackbear-asr](https://github.com/OpenFormosa/blackbear-asr) | 臺灣黑熊 | 語音辨識（ASR） |
+| [openformosa.com](https://openformosa.com/) | | 官方網站 |
 
 ## 參與
 
