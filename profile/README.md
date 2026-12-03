@@ -25,7 +25,7 @@ OpenFormosa 是大家一起打造的台灣開源 AI 社群。通用大模型不�
 
 ## 致謝
 
-運算資源與研究支持來自 Taipei-1、臺大語音實驗室（NTU Speech Lab）與 NTU SPML Lab。感謝每一位貢獻者。
+運算資源與研究支持來自 Taipei-1、臺大語音實驗室（NTU Speech Lab）與 NTU SPML Lab。感謝每一位貢獻者。完整的致謝名單請見 [OpenFormosa 官網致謝區](https://openformosa.com/community/#thanks)。
 
 ---
 
@@ -33,4 +33,4 @@ OpenFormosa 是大家一起打造的台灣開源 AI 社群。通用大模型不�
 
 **English**
 
-OpenFormosa is a community-built open AI project for Taiwan. General-purpose models often miss Taiwanese accents, Taigi, and Mandarin–English code-switching. We build open models and tools that can be fine-tuned and run on ordinary hardware. Join us on [Discord](https://discord.gg/N4YnrjjcW7) or read [CONTRIBUTING.md](https://github.com/OpenFormosa/.github/blob/main/CONTRIBUTING.md). Compute and research support come from Taipei-1, NTU Speech Lab, and NTU SPML Lab.
+OpenFormosa is a community-built open AI project for Taiwan. General-purpose models often miss Taiwanese accents, Taigi, and Mandarin–English code-switching. We build open models and tools that can be fine-tuned and run on ordinary hardware. Join us on [Discord](https://discord.gg/N4YnrjjcW7) or read [CONTRIBUTING.md](https://github.com/OpenFormosa/.github/blob/main/CONTRIBUTING.md). Compute and research support come from Taipei-1, NTU Speech Lab, and NTU SPML Lab. See the [full acknowledgements](https://openformosa.com/community/#thanks).
