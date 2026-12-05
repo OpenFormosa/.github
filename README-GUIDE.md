@@ -154,8 +154,11 @@
 ### 致謝（固定文字）
 
 > 本專案的運算資源與研究支持來自 Taipei-1、臺大語音實驗室（NTU Speech Lab）與 NTU SPML Lab。感謝每一位提出問題、送出 PR 與參與討論的貢獻者。
+>
+> 完整的致謝名單請見 [OpenFormosa 官網致謝區](https://openformosa.com/community/#thanks)。
 
 - 不寫個人姓名。credit 屬於所有貢獻者。
+- 完整名單只在官網致謝區維護。各 repo 只放固定文字與連結，不另列機構。
 - Taipei-1 只寫 Taipei-1，不加其他單位或計畫名稱。
 
 ## 8. 寫作規則
